@@ -1,0 +1,55 @@
+
+header{
+    text-align:center;
+    padding:28px 12px 8px;
+}
+
+main{
+    display:flex;
+    align-items:flex-start;
+    justify-content:center;
+    padding:18px;
+}
+
+
+.formulario{
+    width:100%;
+    border-radius: 12px;
+    padding:20px;
+    border: 1px solid rgba(20,20,20,4);
+}
+
+label{
+    display:block;
+    font-size:0.95rem;
+    margin-bottom:6px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea{
+    width:100%;
+    padding:10px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(20,20,20,0.08);
+    background: #fff;
+    font-size:1rem;
+    outline: none;
+    transition: border-color .12s, box-shadow .12s;
+}
+
+button[type="submit"]{
+    display:inline-block;
+    padding:10px 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight:600;
+    color: white;
+    font-size:1rem;
+    transition: transform .08s ease, box-shadow .08s;
+    background: cadetblue;
+}
+
+
